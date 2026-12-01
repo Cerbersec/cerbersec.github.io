@@ -6,7 +6,7 @@ aside:
 ---
 
 ## RESOURCES AND SOURCES
-This is a non-curated list of sources and resources that helped me get started with hacking and infosec in general. This is by no means a guideline or set path for success in the industry. If you have any questions, reach me on Twitter [@Cerbersec](https://twitter.com/cerbersec).
+This is a non-curated list of sources and resources that helped me get started with hacking and infosec in general. This is by no means a guideline or set path for success in the industry. If you have any questions, reach me on X [@Cerbersec](https://x.com/cerbersec).
 
 ### YouTube
 * [Ippsec](https://www.youtube.com/channel/UCa6eh7gCkpPo5XXUDfygQQA) - For all your awesome HackTheBox walkthroughs
@@ -33,19 +33,18 @@ This is a non-curated list of sources and resources that helped me get started w
 
 ### Cheatsheets
 * [HackTricks](https://book.hacktricks.xyz/) - Extensive documentation of techniques and tools
-* [The Hacker Tools](https://tools.thehacker.recipes/) - Extensive documentation of tecniques and tools
+* [The Hacker Recipes](https://www.thehacker.recipes/) - Extensive documentation of techniques and tools
 * [Red Teaming cheatsheets](https://ired.team/offensive-security-experiments/offensive-security-cheetsheets) - Cheatsheets useful for: pentesting, OSCP, CTF's
 * [Pentestmonkey](http://pentestmonkey.net/) - Pentest goldmine, cheatsheets, tools and more
 * [GTFOBins](https://gtfobins.github.io/) - Curated list of exploitable Linux binaries
-* [LOLBAS](https://lolbas-project.github.io/#dll) - Curated list of living off the land binaries, scripts and libraries
+* [LOLBAS](https://lolbas-project.github.io/) - Curated list of living off the land binaries, scripts and libraries
 
 ### Paid courses
-* [TCM Academy](https://academy.tcm-sec.com/) - Quality courses at affordable prices
-* [Zero-Point Security](https://training.zeropointsecurity.co.uk/collections) - Renowned courses such as CRTO 1 & 2 by the one and only [Rasta Mouse](https://twitter.com/_RastaMouse)
-* [Zero 2 Automated](https://courses.zero2auto.com/) - Malware analysis/reverse engineering
+* [TCM Academy](https://tcm-sec.com/academy/) - Quality courses at affordable prices
+* [Zero-Point Security](https://www.zeropointsecurity.co.uk/courses) - Renowned courses such as CRTO 1 & 2 by the one and only [Rasta Mouse](https://x.com/_RastaMouse)
+* [Zero 2 Automated](https://courses.0ffset.net/) - Malware analysis/reverse engineering
 
 ### Offensive Security Certified Professional (OSCP) Specific
-* [OSCP Goldmine](http://0xc0ffee.io/blog/OSCP-Goldmine)
 * [OSCP Like HackTheBox boxes List by TJnull](https://docs.google.com/spreadsheets/u/1/d/1dwSMIAPIam0PuRBkCiDI88pU3yzrqqHkDtBngUHNCw8/htmlview#)
 * [Awesome OSCP](https://github.com/0x4D31/awesome-oscp) - OSCP related resources
 
@@ -58,7 +57,7 @@ This is a non-curated list of sources and resources that helped me get started w
 * [The Web Application Hacker's Handbook](https://www.amazon.com/Web-Application-Hackers-Handbook-Exploiting/dp/1118026470)
 
 ### Papers
-* [VX-Underground papers](https://vx-underground.org/papers.html)
+* [VX-Underground papers](https://vx-underground.org/Papers)
 
 ### Blogs
 * [Unit42](https://unit42.paloaltonetworks.com/)

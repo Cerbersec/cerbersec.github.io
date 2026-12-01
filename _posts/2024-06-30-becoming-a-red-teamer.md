@@ -13,7 +13,7 @@ I receive the questions "I want to become a red teamer" or "How do I get started
 
 ### 0. What did you do?
 
-Before I dive into my recommendations, let me briefly explain how I got started. I graduated university with a degree in information security. It sounds fancy but it didn't teach me anything useful I still use today during my assessments. In my spare time I made sure to become very proficient at programming in C# and C. I've always had an interest in malware and before I got into an offensive role I practiced a lot of malware analysis which helped me later down the road to write my own capable malware. For those interested I can highly recommend the [Zero2Automated course](https://courses.zero2auto.com/) by [Overfl0w](https://x.com/0verfl0w_). In my spare time I started doing [HackTheBox](https://hackthebox.com) and posting write-ups and walkthroughs on this blog and on X/Twitter.
+Before I dive into my recommendations, let me briefly explain how I got started. I graduated university with a degree in information security. It sounds fancy but it didn't teach me anything useful I still use today during my assessments. In my spare time I made sure to become very proficient at programming in C# and C. I've always had an interest in malware and before I got into an offensive role I practiced a lot of malware analysis which helped me later down the road to write my own capable malware. For those interested I can highly recommend the [Zero2Automated course](https://courses.0ffset.net/) by [Overfl0w](https://x.com/0verfl0w_). In my spare time I started doing [HackTheBox](https://hackthebox.com) and posting write-ups and walkthroughs on this blog and on X/Twitter.
 
 At this point in time I got hired into a red teaming role after completing two internships with [NVISO Security](https://nviso.eu). What made me stand out was my interest and skills in malware development. After being hired I received on the job training, took the RTO I & II certifications and continued honing my malware development skills through additional training.
 
@@ -67,8 +67,8 @@ Unfortunately this is where the free resources stop and I'll be recommending pai
 
 Now it's time to specialize. I recommend to obtain the following certifications:
 
-1. [Red Team Ops I](https://training.zeropointsecurity.co.uk/courses/red-team-ops) by [Zero-Point Security](https://x.com/zeropointsecltd)
-2. [Red Team Ops II](https://training.zeropointsecurity.co.uk/courses/red-team-ops-ii) by [Zero-Point Security](https://x.com/zeropointsecltd)
+1. [Red Team Ops I](https://www.zeropointsecurity.co.uk/courses) by [Zero-Point Security](https://x.com/_ZeroPointSec)
+2. [Red Team Ops II](https://www.zeropointsecurity.co.uk/courses) by [Zero-Point Security](https://x.com/_ZeroPointSec)
 
 ### 5. Pick your poison
 
